@@ -88,7 +88,6 @@
     <setting id="enable.maintenancetools" type="bool">true</setting>
     <setting id="enable.topbarcustommenu" type="bool">false</setting>
     <setting id="enable.topbarmypresets" type="bool">false</setting>
-    <setting id="fentastic.preset.switchiconon" type="bool">false</setting>
     <setting id="enable.addoninfopanel" type="bool">false</setting>
     <setting id="enable.addoncategorysideblade" type="bool">false</setting>
     <setting id="hidemainmenudivider" type="bool">false</setting>
@@ -150,7 +149,7 @@
     <setting id="currentskincolor" type="string"></setting>
     <setting id="topbarcustommenuicon" type="string">icons/system.png</setting>
     <setting id="cinemadefaultsection" type="string"></setting>
-    <setting id="installed_version" type="string">100.0.35b</setting>
+    <setting id="installed_version" type="string">100.0.36</setting>
     <setting id="MenuMovieLabelDB" type="string">Movies</setting>
     <setting id="MenuTVShowLabelDB" type="string">TV Shows</setting>
     <setting id="MenuCustom1LabelDB" type="string">Custom 1</setting>
